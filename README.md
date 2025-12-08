@@ -1,3 +1,4 @@
-The first problem statement in design force challenges is to design a 8-bit counter with synchronous clock,asynchronous reset and enable input.When the load is active that is high ,the counter must load the value from input.Testbench that verifies increment,load and asynchronous reset behaviour.
+1)The first problem statement in design force challenges is to design a 8-bit counter with synchronous clock,asynchronous reset and enable input.When the load is active that is high ,the counter must load the value from input.Testbench that verifies increment,load and asynchronous reset behaviour.
 The inputs we are taking are synchronous clock,asynchronous reset,synchronous load,synchronous enable,8-bit data input and 8-bit counter output as q.
 Here we are using behavioural model and in always block posedge clock or posedge reset then it enters into always block.Inside the always block procedural blocks are there.If the reset is high(1) then the output q is all zeroes with 8-bit,if the load is high then the output takes the input,else if the enable is high then the output q is incremented by 1 or else it remains the same.
+2)
