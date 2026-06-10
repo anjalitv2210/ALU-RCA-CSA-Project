@@ -1,0 +1,22 @@
+VCD info: dumpfile wave.vcd opened for output.
+
+=== DIRECTED TESTS ===
+PASS test1: A=0002 B=0003 op=000 => Y=0005 cout=0 zero=0
+PASS test2: A=000a B=0005 op=000 => Y=000f cout=0 zero=0
+PASS test3: A=ffff B=0001 op=000 => Y=0000 cout=1 zero=1
+PASS test4: A=8000 B=8000 op=000 => Y=0000 cout=1 zero=1
+PASS test5: A=000a B=0003 op=001 => Y=0007 cout=1 zero=0
+PASS test6: A=0005 B=0005 op=001 => Y=0000 cout=1 zero=1
+PASS test7: A=0003 B=000a op=001 => Y=fff9 cout=0 zero=0
+PASS test8: A=ff00 B=0ff0 op=010 => Y=0f00 cout=0 zero=0
+PASS test9: A=aaaa B=5555 op=010 => Y=0000 cout=0 zero=1
+PASS test10: A=ff00 B=00ff op=011 => Y=ffff cout=0 zero=0
+PASS test11: A=aaaa B=5555 op=011 => Y=ffff cout=0 zero=0
+PASS test12: A=ffff B=ffff op=100 => Y=0000 cout=0 zero=1
+PASS test13: A=aaaa B=5555 op=100 => Y=ffff cout=0 zero=0
+
+=== RANDOM TESTS ===
+
+=== SUMMARY ===
+ALL TESTS PASSED
+tb_alu_csa.v:166: $finish called at 3146000 (1ps)
